@@ -1,4 +1,4 @@
-export const BASE_URL = "https://finvoice-ai-backend.onrender.com";
+export const BASE_URL = "http://localhost:5000";
 
 export const API_PATHS = {
   AUTH: {
@@ -18,6 +18,7 @@ export const API_PATHS = {
 
   AI: {
     PARSE_INVOICE_TEXT: '/api/ai/parse-text',
+    CREATE_INVOICE_FROM_TEXT: '/api/ai/create-invoice',
     GENERATE_REMINDER: '/api/ai/generate-reminder',
     GET_DASHBOARD_SUMMARY: '/api/ai/dashboard-summary'
   }

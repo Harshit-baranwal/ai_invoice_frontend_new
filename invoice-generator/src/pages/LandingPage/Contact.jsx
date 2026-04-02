@@ -14,7 +14,7 @@ const Contact = () => {
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center text-blue-900 font-semibold">HS</div>
             <div>
-              <div className="text-sm font-semibold text-slate-900">Harsimarpreet Singh Sahota</div>
+              <div className="text-sm font-semibold text-slate-900">  Harshit</div>
               <div className="text-sm text-slate-500">Creator & Developer</div>
             </div>
           </div>
@@ -22,7 +22,7 @@ const Contact = () => {
           <div className="bg-slate-50 p-4 rounded-lg">
             <p className="text-sm text-slate-700">Email</p>
             <a href="mailto:harsimar1288@gmail.com" className="text-blue-900 font-medium hover:underline">
-              harsimar1288@gmail.com
+              harshit@gmail.com
             </a>
           </div>
 
